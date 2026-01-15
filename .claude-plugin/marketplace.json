@@ -1,0 +1,27 @@
+{
+  "name": "blueAI-marketplace",
+  "owner": {
+    "name": "ChamberZ40",
+    "email": "chamberz40@github.com"
+  },
+  "metadata": {
+    "description": "BlueAI 团队 Claude Code 插件市场",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": {
+        "source": "github",
+        "repo": "ChamberZ40/my_skills"
+      },
+      "description": "团队共享技能包，包含飞书(Lark)开发工具",
+      "version": "1.0.0",
+      "author": {
+        "name": "ChamberZ40"
+      },
+      "keywords": ["team", "lark", "feishu", "bitable", "skills"],
+      "category": "productivity"
+    }
+  ]
+}
